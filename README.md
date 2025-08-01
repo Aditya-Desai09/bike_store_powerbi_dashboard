@@ -31,4 +31,4 @@ Find dashboard screenshots in `screenshots/`.
 
 ## Contact
 
-For questions or feedback, please open an issue or reach out via [your email/GitHub].
+For questions or feedback, please open an issue or reach out via https://github.com/Aditya-Desai09.
